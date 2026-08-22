@@ -4,6 +4,7 @@ import { useEffect, useRef } from 'react';
 import { useTheme } from 'next-themes';
 import Hero from '@/components/Hero';
 import TechMarquee from '@/components/TechMarquee';
+import Experience from '@/components/Experience';
 import ProjectGrid from '@/components/ProjectGrid';
 import GithubActivity from '@/components/GithubActivity';
 import Achievements from '@/components/Achievements';
@@ -120,6 +121,9 @@ export default function HomePage() {
 
           <hr className="section-divider" />
           <TechMarquee />
+
+          <hr className="section-divider" />
+          <Experience />
 
           <hr className="section-divider" />
           <ProjectGrid />

@@ -350,3 +350,57 @@ main {
 [data-theme="light"] .achievement-card-wrap               { background: #d8d8d8; }
 [data-theme="light"] .achievement-card-inner              { background: #ffffff; }
 [data-theme="light"] .achievement-card-wrap:hover .achievement-card-inner { background: #f5f5f5; }
+
+/* ─── Experience card shine-border ──────────────────── */
+.experience-card-wrap {
+  position: relative;
+  border-radius: 0.75rem;
+  padding: 1px;
+  background: #1a1a1a;
+  transition: background 0.3s ease;
+}
+
+.experience-card-wrap::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: inherit;
+  background: conic-gradient(
+    from var(--border-angle),
+    transparent 0%,
+    transparent 35%,
+    rgba(74, 222, 128, 0.55) 50%,
+    transparent 65%,
+    transparent 100%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+          mask-composite: exclude;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.experience-card-wrap:hover::before {
+  opacity: 1;
+  animation: spin-border 2.4s linear infinite;
+}
+
+.experience-card-inner {
+  position: relative;
+  z-index: 1;
+  border-radius: calc(0.75rem - 1px);
+  background: #0d0d0d;
+  transition: background 0.3s ease;
+}
+
+.experience-card-wrap:hover .experience-card-inner {
+  background: #111111;
+}
+
+/* ── Light mode overrides for experience cards ── */
+[data-theme="light"] .experience-card-wrap               { background: #d8d8d8; }
+[data-theme="light"] .experience-card-inner              { background: #ffffff; }
+[data-theme="light"] .experience-card-wrap:hover .experience-card-inner { background: #f5f5f5; }

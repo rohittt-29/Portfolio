@@ -82,10 +82,10 @@ export default function Hero() {
           sure technically worked but looked great.
         </p>
         <p>
-          Right now I'm levelling up — learning TypeScript properly, poking at
-          PostgreSQL, and trying to write code that future-me won't curse.
-          I'm open to internships, freelance work, or just building something
-          interesting together.
+          Currently working at Feat Systems as a Node.js Developer — building
+          Actionabl, an enterprise automation platform on Node.js and
+          PostgreSQL. Also levelling up on TypeScript and trying to write
+          code that future-me won't curse.
         </p>
       </motion.div>
 
