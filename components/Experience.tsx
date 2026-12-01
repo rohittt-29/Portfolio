@@ -18,12 +18,15 @@ const experiences: ExperienceItem[] = [
   {
     company: 'Feat Systems Pvt. Ltd.',
     role: 'Node.js Developer',
-    period: 'July 2026 – Present',
+    period: 'July 2026 – October 2026',
     location: 'Mumbai, Maharashtra',
     website: 'https://featsystems.com',
-    current: true,
+    current: false,
     description: [
-      'Working on Actionabl — an enterprise automation platform built on Node.js and PostgreSQL.',
+      'Worked on Actionabl, an enterprise process automation platform, to automate repetitive business workflows.',
+      'Developed and configured automation workflows to streamline business processes and reduce manual effort.',
+      'Worked on workflow execution, debugging, and troubleshooting automation-related issues.',
+
     ],
     tags: ['Node.js', 'PostgreSQL', 'Enterprise', 'Automation'],
   },
